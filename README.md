@@ -2,8 +2,6 @@
 
 A curated list of theatre and performance archives with genuinely accessible digital collections. The list starts with an index of 195 countries. Countries with existing entries are hyperlinked directly to their section. Countries without entries remain as plain text — not to suggest they lack archives, but to make visible what is missing from this list and to invite contributions.This list is a work in progress and always will be.
 
-Contributions welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
 ---
 ## Criteria for inclusion
 - Publicly accessible digital collection (not just a website)
@@ -28,12 +26,6 @@ Papua New Guinea · Paraguay · Peru · Philippines · Poland · Portugal · Qat
 Syria · Tajikistan · Tanzania · Thailand · Timor-Leste · Togo · Tonga · Trinidad and Tobago · Tunisia · Turkey · Turkmenistan · Tuvalu · Uganda · Ukraine · United Arab Emirates · United Kingdom · United States of America · Uruguay · Uzbekistan · Vanuatu · Venezuela · Vietnam · Yemen · Zambia · Zimbabwe
 
 ---
-## France
-
-- 
-
-
----
 
 ## Germany
 
@@ -43,11 +35,7 @@ Syria · Tajikistan · Tanzania · Thailand · Timor-Leste · Togo · Tonga · T
   Focus: theatre, performance, visual arts, literature, music — 20th century to present  
   Access: partial online · reading room access required for full collection
 
-
-
 ---
-
-
 
 ## International
 
